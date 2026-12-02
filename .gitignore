@@ -1,3 +1,5 @@
+# the make.fun kit, the build output and the transcript bundle stay out of git
+
 kit/
 out/
 transcripts.tar.gz
